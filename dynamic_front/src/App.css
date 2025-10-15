@@ -1,0 +1,7 @@
+.av {
+  display: flex;
+}
+
+.column {
+  flex: 50%
+}
